@@ -18,12 +18,27 @@ A continuación se destacan los integrantes involucrados en el desarrollo del si
     
 Función principal para generar una Orden de Trabajo
 Esta función crea una OT con todos los elementos solicitados:
-- Número único de OT
+- Folio único de orden de trabajo (OT).
+    
+    El folio correspodiente a la orden de trabajo asignada es establecida de acuerdo a la base de datos.
 - Máquina asignada con código
-- Área del técnico
-- Fechas de inicio y fin
+    
+    
+- Área del técnico asignado
+
+    Se
+- Fechas de inicio y finalización
+    
+    La fecha de inicio de una actividad esta integrada para llevar a cabo 
 - Tipo de actividad (inspección o preventivo)
-- Descripción y procedimientos
+- Descripción y de los procedimientos asignados
 
 ## **Lenguaje de programación utilizado**
-Para el desarrollo de esta herramienta se utilizo el 
+Para el desarrollo de esta herramienta se utilizo el lenguaje de Rust; dicho lenguaje permite un flujo de ejecución del programa rapida y adaptable a diferentes tipos de unidades de procesamiento. 
+
+<img src="image.png" alt="alt text" width="40%">
+
+## Version de iPynb
+El programá de asignación de orden de trabajo tiene su respectiva versión del software dentro de la plataforma de collab.
+
+### Link a la version de Jupyter Notebooke: https://colab.research.google.com/drive/1uB9ZuUyWi1i_LWg--Hq22GhmrNevIm-I?usp=sharing
