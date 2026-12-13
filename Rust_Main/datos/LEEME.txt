@@ -1,0 +1,7 @@
+Esta carpeta guarda datos locales generados por la aplicación:
+
+    mantenimiento_preventivo.db     Base SQLite
+    ordenes_trabajo/                PDFs de las OT
+
+No se versiona en git porque puede contener datos personales y documentos
+internos. Se crea automáticamente al arrancar la aplicación.

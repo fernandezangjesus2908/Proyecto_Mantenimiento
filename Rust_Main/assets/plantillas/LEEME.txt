@@ -1,0 +1,5 @@
+Plantillas de documentos (opcional).
+
+En la primera versión el PDF se dibuja con printpdf desde código; esta carpeta
+queda reservada para plantillas futuras (por ejemplo, un PDF base o recursos de
+diseño). No es necesario crear nada aquí todavía.

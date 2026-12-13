@@ -1,0 +1,15 @@
+-- ============================================================================
+-- 0002 · Datos semilla
+-- ============================================================================
+-- Datos iniciales para que la aplicación arranque con catálogos útiles.
+--
+-- Contenido recomendado (ver guía, sección "Catálogos"):
+--   * 9 máquinas del notebook (ELE-01, ELE-02, PRO-01..03, SER-01..04).
+--   * Catálogo de tareas de ejemplo.
+--   * Planes de mantenimiento de ejemplo para una o dos máquinas.
+--   * Artículos de almacén de ejemplo.
+--   * Técnicos y supervisores FICTICIOS (nunca datos personales reales).
+--
+-- Usa `INSERT OR IGNORE` para que la migración sea idempotente si se vuelve a
+-- ejecutar sobre una base que ya tiene los datos.
+-- ============================================================================

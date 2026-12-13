@@ -1,0 +1,21 @@
+/target
+
+# Configuración local y secretos
+.env
+.env.local
+
+# Base de datos y documentos generados
+datos/*.db
+datos/*.db-shm
+datos/*.db-wal
+datos/ordenes_trabajo/
+datos/exportaciones/
+*.pdf
+
+# Registros y temporales
+*.log
+*.tmp
+.DS_Store
+
+# Permitir plantillas PDF versionadas (si se añaden en el futuro)
+!assets/plantillas/*.pdf

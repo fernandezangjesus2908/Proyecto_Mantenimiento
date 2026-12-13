@@ -1,0 +1,10 @@
+Coloca aquí el logo del encabezado de la OT con el nombre exacto:
+
+    logo.png
+
+El notebook original lo tenía embebido en la celda 57 como
+`imagenes_instituto/logo (1).png`. Extráelo desde el notebook o pide el archivo
+original, y guárdalo en esta carpeta.
+
+Si el logo falta, el generador de PDF debe continuar sin logo y registrar un
+warning; no debe fallar la generación de la OT.

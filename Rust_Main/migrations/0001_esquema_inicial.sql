@@ -1,0 +1,19 @@
+-- ============================================================================
+-- 0001 · Esquema inicial
+-- ============================================================================
+-- Pega aquí el DDL recomendado de la guía:
+--   docs/GUIA_IMPLEMENTACION_RUST.rst, sección "Modelo de datos".
+--
+-- Requisitos mínimos:
+--   * PRAGMA foreign_keys se activa en conexion.rs, no aquí.
+--   * Tablas: maquinas, componentes, catalogo_tareas, plan_mantenimiento,
+--     tecnicos, supervisores, almacen_general, ordenes_trabajo,
+--     actividades_ot, secuencias_folio.
+--   * Claves foráneas con ON DELETE/UPDATE explícitos.
+--   * Índices para las consultas del historial y de los combos.
+--   * CHECK para enums (tipo de mantenimiento, estado, tipo de artículo,
+--     unidad de medida) y para stock/horas no negativos.
+--
+-- Este archivo debe ser SQL válido incluso antes de completarlo. No dejes
+-- sentencias a medias: si necesitas probar, comenta el bloque con `--`.
+-- ============================================================================

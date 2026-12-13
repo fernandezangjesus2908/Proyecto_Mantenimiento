@@ -1,0 +1,62 @@
+[package]
+name = "Rust_Main"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Sistema GMAO de mantenimiento preventivo (esqueleto para implementación guiada)"
+publish = false
+
+[lib]
+name = "mantenimiento"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mantenimiento"
+path = "src/main.rs"
+
+[dependencies]
+# --- Núcleo y utilidades -------------------------------------------------
+serde = { version = "1.0.229", features = ["derive"] }
+chrono = { version = "0.4.45", features = ["serde"] }
+chrono-tz = "0.10.4"
+thiserror = "2.0.21"
+anyhow = "1.0.105"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+dotenvy = "0.15.7"
+
+# --- Persistencia --------------------------------------------------------
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+csv = "1.4.0"
+
+# --- Documentos y correo -------------------------------------------------
+# printpdf sin las features de HTML/CSS: evita azul-layout (muy pesado).
+# "png" permite incrustar el logo. Si se necesita maquetación HTML, añadir
+# la feature "html" (y asumir el coste de compilación).
+printpdf = { version = "0.13.1", default-features = false, features = ["png"] }
+lettre = { version = "0.11.25", default-features = false, features = ["smtp-transport", "builder", "rustls-tls"] }
+
+# --- Interfaz de escritorio ---------------------------------------------
+# Backend glow (OpenGL) en lugar de wgpu: más ligero para formularios.
+eframe = { version = "0.38.0", default-features = false, features = [
+    "accesskit",
+    "clipboard",
+    "default_fonts",
+    "glow",
+    "links",
+    "system_fonts",
+    "wayland",
+    "x11",
+] }
+rfd = "0.18.0"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.cargo]
+# Las dependencias están configuradas para las fases siguientes; el esqueleto
+# todavía no las usa. Evita el aviso hasta que se implemente la lógica.
+unused_dependencies = "allow"
