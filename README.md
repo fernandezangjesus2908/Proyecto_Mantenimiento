@@ -26,12 +26,19 @@ Esta función crea una OT con todos los elementos solicitados:
     
 - Área del técnico asignado
 
-    Se
+    Se asigna el area de trabajo donde el tecnico cumplira las funciones correspondientes para realizar con exito su orden de trabajo.
+
 - Fechas de inicio y finalización
     
     La fecha de inicio de una actividad esta integrada para llevar a cabo 
-- Tipo de actividad (inspección o preventivo)
-- Descripción y de los procedimientos asignados
+    
+- Tipo de actividad (inspección o preventivo).
+
+    
+
+- Descripción y de los procedimientos asignados.
+    
+    Se adjunta paso a paso las instrucciónes para llevar a cabo la orden de trabajo.
 
 ## **Lenguaje de programación utilizado**
 Para el desarrollo de esta herramienta se utilizo el lenguaje de Rust; dicho lenguaje permite un flujo de ejecución del programa rapida y adaptable a diferentes tipos de unidades de procesamiento. 
